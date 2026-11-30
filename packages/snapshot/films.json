@@ -5,7 +5,7 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 320.5598
+    "popularity": 314.2514
   },
   {
     "tmdbId": 1595124,
@@ -13,22 +13,22 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 107,
     "posterPath": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-    "popularity": 116.2051
-  },
-  {
-    "tmdbId": 1496696,
-    "title": "Breeder",
-    "releaseDate": "2026-10-28",
-    "runtimeMin": 97,
-    "posterPath": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-    "popularity": 110.552
+    "popularity": 111.356
   },
   {
     "tmdbId": 1458300,
     "title": "The Mosquito Bowl",
     "releaseDate": "2026-10-30",
     "runtimeMin": 129,
-    "posterPath": "/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-    "popularity": 106.7728
+    "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "popularity": 106.6626
+  },
+  {
+    "tmdbId": 1538497,
+    "title": "Hexed",
+    "releaseDate": "2026-11-25",
+    "runtimeMin": 103,
+    "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "popularity": 100.5914
   }
 ]
