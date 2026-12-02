@@ -5,15 +5,7 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 293.926
-  },
-  {
-    "tmdbId": 1400940,
-    "title": "Clayface",
-    "releaseDate": "2026-10-23",
-    "runtimeMin": 109,
-    "posterPath": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "popularity": 103.4204
+    "popularity": 276.993
   },
   {
     "tmdbId": 1458300,
@@ -21,7 +13,15 @@
     "releaseDate": "2026-10-30",
     "runtimeMin": 129,
     "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-    "popularity": 103.2645
+    "popularity": 96.2595
+  },
+  {
+    "tmdbId": 1538497,
+    "title": "Hexed",
+    "releaseDate": "2026-11-25",
+    "runtimeMin": 103,
+    "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "popularity": 93.4898
   },
   {
     "tmdbId": 1595124,
@@ -29,6 +29,6 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 107,
     "posterPath": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-    "popularity": 101.6434
+    "popularity": 91.5286
   }
 ]
