@@ -5,15 +5,7 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 276.993
-  },
-  {
-    "tmdbId": 1458300,
-    "title": "The Mosquito Bowl",
-    "releaseDate": "2026-10-30",
-    "runtimeMin": 129,
-    "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-    "popularity": 96.2595
+    "popularity": 264.3372
   },
   {
     "tmdbId": 1538497,
@@ -21,7 +13,7 @@
     "releaseDate": "2026-11-25",
     "runtimeMin": 103,
     "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-    "popularity": 93.4898
+    "popularity": 89.7234
   },
   {
     "tmdbId": 1595124,
@@ -29,6 +21,14 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 107,
     "posterPath": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-    "popularity": 91.5286
+    "popularity": 88.1964
+  },
+  {
+    "tmdbId": 1458300,
+    "title": "The Mosquito Bowl",
+    "releaseDate": "2026-10-30",
+    "runtimeMin": 129,
+    "posterPath": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "popularity": 81.9115
   }
 ]
