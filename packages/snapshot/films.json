@@ -5,7 +5,7 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
     "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "popularity": 359.5619
+    "popularity": 379.3385
   },
   {
     "tmdbId": 1300968,
@@ -13,7 +13,15 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 170.0473
+    "popularity": 172.8317
+  },
+  {
+    "tmdbId": 1170608,
+    "title": "Dune: Part Three",
+    "releaseDate": "2026-12-15",
+    "runtimeMin": 151,
+    "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+    "popularity": 146.7359
   },
   {
     "tmdbId": 1402181,
@@ -21,15 +29,7 @@
     "releaseDate": "2026-11-05",
     "runtimeMin": 149,
     "posterPath": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-    "popularity": 149.1203
-  },
-  {
-    "tmdbId": 1170608,
-    "title": "Dune: Part Three",
-    "releaseDate": "2026-12-18",
-    "runtimeMin": 151,
-    "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-    "popularity": 143.5688
+    "popularity": 125.2888
   },
   {
     "tmdbId": 1437511,
@@ -37,7 +37,7 @@
     "releaseDate": "2026-11-13",
     "runtimeMin": 126,
     "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "popularity": 117.6414
+    "popularity": 123.3761
   },
   {
     "tmdbId": 1562642,
@@ -45,14 +45,14 @@
     "releaseDate": "2026-11-11",
     "runtimeMin": 90,
     "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "popularity": 64.6018
+    "popularity": 66.395
   },
   {
-    "tmdbId": 1379537,
-    "title": "The Gallerist",
-    "releaseDate": "2026-12-04",
-    "runtimeMin": 89,
-    "posterPath": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-    "popularity": 60.1365
+    "tmdbId": 1538497,
+    "title": "Hexed",
+    "releaseDate": "2026-11-25",
+    "runtimeMin": 103,
+    "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "popularity": 56.7893
   }
 ]
