@@ -4,8 +4,8 @@
     "title": "Avengers: Doomsday",
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
-    "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "popularity": 379.3385
+    "posterPath": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+    "popularity": 410.705
   },
   {
     "tmdbId": 1300968,
@@ -13,7 +13,7 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 172.8317
+    "popularity": 173.852
   },
   {
     "tmdbId": 1170608,
@@ -21,15 +21,7 @@
     "releaseDate": "2026-12-15",
     "runtimeMin": 151,
     "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-    "popularity": 146.7359
-  },
-  {
-    "tmdbId": 1402181,
-    "title": "Scene",
-    "releaseDate": "2026-11-05",
-    "runtimeMin": 149,
-    "posterPath": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-    "popularity": 125.2888
+    "popularity": 147.1362
   },
   {
     "tmdbId": 1437511,
@@ -37,7 +29,15 @@
     "releaseDate": "2026-11-13",
     "runtimeMin": 126,
     "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "popularity": 123.3761
+    "popularity": 123.2957
+  },
+  {
+    "tmdbId": 1402181,
+    "title": "Scene",
+    "releaseDate": "2026-11-05",
+    "runtimeMin": 149,
+    "posterPath": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "popularity": 105.2742
   },
   {
     "tmdbId": 1562642,
@@ -45,14 +45,6 @@
     "releaseDate": "2026-11-11",
     "runtimeMin": 90,
     "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "popularity": 66.395
-  },
-  {
-    "tmdbId": 1538497,
-    "title": "Hexed",
-    "releaseDate": "2026-11-25",
-    "runtimeMin": 103,
-    "posterPath": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-    "popularity": 56.7893
+    "popularity": 70.9385
   }
 ]
