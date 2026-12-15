@@ -5,7 +5,15 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
     "posterPath": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-    "popularity": 410.705
+    "popularity": 771.7777
+  },
+  {
+    "tmdbId": 1170608,
+    "title": "Dune: Part Three",
+    "releaseDate": "2026-12-18",
+    "runtimeMin": 151,
+    "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "popularity": 444.4001
   },
   {
     "tmdbId": 1300968,
@@ -13,15 +21,7 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 173.852
-  },
-  {
-    "tmdbId": 1170608,
-    "title": "Dune: Part Three",
-    "releaseDate": "2026-12-15",
-    "runtimeMin": 151,
-    "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-    "popularity": 147.1362
+    "popularity": 164.3067
   },
   {
     "tmdbId": 1437511,
@@ -29,7 +29,7 @@
     "releaseDate": "2026-11-13",
     "runtimeMin": 126,
     "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "popularity": 123.2957
+    "popularity": 112.8745
   },
   {
     "tmdbId": 1402181,
@@ -37,7 +37,7 @@
     "releaseDate": "2026-11-05",
     "runtimeMin": 149,
     "posterPath": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-    "popularity": 105.2742
+    "popularity": 84.1854
   },
   {
     "tmdbId": 1562642,
@@ -45,6 +45,6 @@
     "releaseDate": "2026-11-11",
     "runtimeMin": 90,
     "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "popularity": 70.9385
+    "popularity": 68.0633
   }
 ]
