@@ -4,16 +4,16 @@
     "title": "Avengers: Doomsday",
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
-    "posterPath": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-    "popularity": 771.7777
+    "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "popularity": 707.2722
   },
   {
     "tmdbId": 1170608,
     "title": "Dune: Part Three",
     "releaseDate": "2026-12-18",
     "runtimeMin": 151,
-    "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "popularity": 444.4001
+    "posterPath": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+    "popularity": 313.0291
   },
   {
     "tmdbId": 1300968,
@@ -21,7 +21,7 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 164.3067
+    "popularity": 156.8072
   },
   {
     "tmdbId": 1437511,
@@ -29,15 +29,15 @@
     "releaseDate": "2026-11-13",
     "runtimeMin": 126,
     "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "popularity": 112.8745
+    "popularity": 94.2111
   },
   {
-    "tmdbId": 1402181,
-    "title": "Scene",
-    "releaseDate": "2026-11-05",
-    "runtimeMin": 149,
-    "posterPath": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-    "popularity": 84.1854
+    "tmdbId": 1286656,
+    "title": "I Play Rocky",
+    "releaseDate": "2026-11-06",
+    "runtimeMin": 129,
+    "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+    "popularity": 72.833
   },
   {
     "tmdbId": 1562642,
@@ -45,6 +45,14 @@
     "releaseDate": "2026-11-11",
     "runtimeMin": 90,
     "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "popularity": 68.0633
+    "popularity": 64.64
+  },
+  {
+    "tmdbId": 1381273,
+    "title": "Paper Tiger",
+    "releaseDate": "2026-11-13",
+    "runtimeMin": 115,
+    "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "popularity": 58.0669
   }
 ]
