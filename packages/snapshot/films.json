@@ -5,15 +5,15 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
     "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "popularity": 707.2722
+    "popularity": 1326.3147
   },
   {
     "tmdbId": 1170608,
     "title": "Dune: Part Three",
     "releaseDate": "2026-12-18",
     "runtimeMin": 151,
-    "posterPath": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-    "popularity": 313.0291
+    "posterPath": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+    "popularity": 358.3777
   },
   {
     "tmdbId": 1300968,
@@ -21,7 +21,15 @@
     "releaseDate": "2026-11-20",
     "runtimeMin": 159,
     "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "popularity": 156.8072
+    "popularity": 151.2361
+  },
+  {
+    "tmdbId": 1286656,
+    "title": "I Play Rocky",
+    "releaseDate": "2026-11-06",
+    "runtimeMin": 128,
+    "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+    "popularity": 85.8964
   },
   {
     "tmdbId": 1437511,
@@ -29,23 +37,7 @@
     "releaseDate": "2026-11-13",
     "runtimeMin": 126,
     "posterPath": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "popularity": 94.2111
-  },
-  {
-    "tmdbId": 1286656,
-    "title": "I Play Rocky",
-    "releaseDate": "2026-11-06",
-    "runtimeMin": 129,
-    "posterPath": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-    "popularity": 72.833
-  },
-  {
-    "tmdbId": 1562642,
-    "title": "Ghost Soldier",
-    "releaseDate": "2026-11-11",
-    "runtimeMin": 90,
-    "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-    "popularity": 64.64
+    "popularity": 76.1376
   },
   {
     "tmdbId": 1381273,
@@ -53,6 +45,14 @@
     "releaseDate": "2026-11-13",
     "runtimeMin": 115,
     "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-    "popularity": 58.0669
+    "popularity": 72.2955
+  },
+  {
+    "tmdbId": 1562642,
+    "title": "Ghost Soldier",
+    "releaseDate": "2026-11-11",
+    "runtimeMin": 90,
+    "posterPath": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+    "popularity": 59.3801
   }
 ]
