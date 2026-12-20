@@ -1,37 +1,5 @@
 [
   {
-    "id": "meridian-downtown/hall-01@2026-12-19T20:00:00.000Z",
-    "auditoriumId": "meridian-downtown/hall-01",
-    "tmdbFilmId": 1003596,
-    "startsAtIso": "2026-12-19T20:00:00.000Z",
-    "localTime": "12:00",
-    "baseCents": 1200
-  },
-  {
-    "id": "meridian-downtown/hall-01@2026-12-19T23:00:00.000Z",
-    "auditoriumId": "meridian-downtown/hall-01",
-    "tmdbFilmId": 1003596,
-    "startsAtIso": "2026-12-19T23:00:00.000Z",
-    "localTime": "15:00",
-    "baseCents": 1200
-  },
-  {
-    "id": "meridian-downtown/hall-01@2026-12-20T02:00:00.000Z",
-    "auditoriumId": "meridian-downtown/hall-01",
-    "tmdbFilmId": 1170608,
-    "startsAtIso": "2026-12-20T02:00:00.000Z",
-    "localTime": "18:00",
-    "baseCents": 1200
-  },
-  {
-    "id": "meridian-downtown/hall-01@2026-12-20T05:00:00.000Z",
-    "auditoriumId": "meridian-downtown/hall-01",
-    "tmdbFilmId": 1003596,
-    "startsAtIso": "2026-12-20T05:00:00.000Z",
-    "localTime": "21:00",
-    "baseCents": 1200
-  },
-  {
     "id": "meridian-downtown/hall-01@2026-12-20T20:00:00.000Z",
     "auditoriumId": "meridian-downtown/hall-01",
     "tmdbFilmId": 1003596,
@@ -220,6 +188,38 @@
     "auditoriumId": "meridian-downtown/hall-01",
     "tmdbFilmId": 1003596,
     "startsAtIso": "2026-12-26T05:00:00.000Z",
+    "localTime": "21:00",
+    "baseCents": 1200
+  },
+  {
+    "id": "meridian-downtown/hall-01@2026-12-26T20:00:00.000Z",
+    "auditoriumId": "meridian-downtown/hall-01",
+    "tmdbFilmId": 1003596,
+    "startsAtIso": "2026-12-26T20:00:00.000Z",
+    "localTime": "12:00",
+    "baseCents": 1200
+  },
+  {
+    "id": "meridian-downtown/hall-01@2026-12-26T23:00:00.000Z",
+    "auditoriumId": "meridian-downtown/hall-01",
+    "tmdbFilmId": 1003596,
+    "startsAtIso": "2026-12-26T23:00:00.000Z",
+    "localTime": "15:00",
+    "baseCents": 1200
+  },
+  {
+    "id": "meridian-downtown/hall-01@2026-12-27T02:00:00.000Z",
+    "auditoriumId": "meridian-downtown/hall-01",
+    "tmdbFilmId": 1170608,
+    "startsAtIso": "2026-12-27T02:00:00.000Z",
+    "localTime": "18:00",
+    "baseCents": 1200
+  },
+  {
+    "id": "meridian-downtown/hall-01@2026-12-27T05:00:00.000Z",
+    "auditoriumId": "meridian-downtown/hall-01",
+    "tmdbFilmId": 1003596,
+    "startsAtIso": "2026-12-27T05:00:00.000Z",
     "localTime": "21:00",
     "baseCents": 1200
   }
