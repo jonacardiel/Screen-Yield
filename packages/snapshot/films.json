@@ -4,8 +4,8 @@
     "title": "Avengers: Doomsday",
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
-    "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "popularity": 1389.5947
+    "posterPath": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+    "popularity": 1204.1995
   },
   {
     "tmdbId": 1170608,
@@ -13,6 +13,14 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 151,
     "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "popularity": 372.0352
+    "popularity": 344.6319
+  },
+  {
+    "tmdbId": 940009,
+    "title": "Ray Gunn",
+    "releaseDate": "2026-12-04",
+    "runtimeMin": 120,
+    "posterPath": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "popularity": 192.263
   }
 ]
