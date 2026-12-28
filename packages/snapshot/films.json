@@ -5,7 +5,7 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
     "posterPath": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-    "popularity": 1070.6685
+    "popularity": 1011.8732
   },
   {
     "tmdbId": 1170608,
@@ -13,7 +13,7 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 151,
     "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "popularity": 324.5137
+    "popularity": 315.4444
   },
   {
     "tmdbId": 1457866,
@@ -21,6 +21,14 @@
     "releaseDate": "2026-11-25",
     "runtimeMin": 143,
     "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-    "popularity": 221.3184
+    "popularity": 239.9942
+  },
+  {
+    "tmdbId": 1145110,
+    "title": "King",
+    "releaseDate": "2026-12-23",
+    "runtimeMin": 197,
+    "posterPath": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "popularity": 192.9239
   }
 ]
