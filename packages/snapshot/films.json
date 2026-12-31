@@ -5,7 +5,7 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 152,
     "posterPath": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
-    "popularity": 922.7018
+    "popularity": 919.2383
   },
   {
     "tmdbId": 1170608,
@@ -13,15 +13,7 @@
     "releaseDate": "2026-12-18",
     "runtimeMin": 151,
     "posterPath": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "popularity": 299.4774
-  },
-  {
-    "tmdbId": 1457866,
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-    "releaseDate": "2026-11-25",
-    "runtimeMin": 143,
-    "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-    "popularity": 232.0608
+    "popularity": 314.2879
   },
   {
     "tmdbId": 1260649,
@@ -29,6 +21,14 @@
     "releaseDate": "2026-12-25",
     "runtimeMin": 121,
     "posterPath": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-    "popularity": 215.5402
+    "popularity": 221.831
+  },
+  {
+    "tmdbId": 1457866,
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "releaseDate": "2026-11-25",
+    "runtimeMin": 143,
+    "posterPath": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "popularity": 219.1511
   }
 ]
